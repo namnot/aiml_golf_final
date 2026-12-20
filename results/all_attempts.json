@@ -1,0 +1,220 @@
+{
+  "IMG_2528": {
+    "fps": 30.002427380856055,
+    "calibration": [
+      172,
+      222
+    ],
+    "attempts": [
+      {
+        "start": 252,
+        "down": 325,
+        "cross": 335,
+        "decision": 338,
+        "result": "impact",
+        "crossing_seconds": 11.166
+      }
+    ]
+  },
+  "IMG_2529": {
+    "fps": 30.00291857184551,
+    "calibration": [
+      90,
+      140
+    ],
+    "attempts": [
+      {
+        "start": 182,
+        "down": 291,
+        "cross": 299,
+        "decision": 301,
+        "result": "impact",
+        "crossing_seconds": 9.966
+      }
+    ]
+  },
+  "IMG_2530": {
+    "fps": 30.002674035118993,
+    "calibration": [
+      187,
+      237
+    ],
+    "attempts": [
+      {
+        "start": 269,
+        "down": 332,
+        "cross": 341,
+        "decision": 343,
+        "result": "impact",
+        "crossing_seconds": 11.366
+      }
+    ]
+  },
+  "IMG_2531": {
+    "fps": 30.0,
+    "calibration": [
+      40,
+      90
+    ],
+    "attempts": [
+      {
+        "start": 107,
+        "down": 162,
+        "cross": 173,
+        "decision": 175,
+        "result": "impact",
+        "crossing_seconds": 5.767
+      }
+    ]
+  },
+  "IMG_2532": {
+    "fps": 30.004225947316524,
+    "calibration": [
+      87,
+      137
+    ],
+    "attempts": [
+      {
+        "start": 173,
+        "down": 191,
+        "cross": 212,
+        "decision": 212,
+        "result": "reset",
+        "crossing_seconds": 7.066
+      },
+      {
+        "start": 312,
+        "down": 381,
+        "cross": 390,
+        "decision": 392,
+        "result": "impact",
+        "crossing_seconds": 12.998
+      }
+    ]
+  },
+  "IMG_2533": {
+    "fps": 30.002043735949314,
+    "calibration": [
+      77,
+      127
+    ],
+    "attempts": [
+      {
+        "start": 137,
+        "down": 158,
+        "cross": 179,
+        "decision": 183,
+        "result": "reset",
+        "crossing_seconds": 5.966
+      },
+      {
+        "start": 240,
+        "down": 278,
+        "cross": 293,
+        "decision": 295,
+        "result": "impact",
+        "crossing_seconds": 9.766
+      }
+    ]
+  },
+  "IMG_2534": {
+    "fps": 30.00284117814187,
+    "calibration": [
+      99,
+      149
+    ],
+    "attempts": [
+      {
+        "start": 230,
+        "down": 298,
+        "cross": 314,
+        "decision": 317,
+        "result": "impact",
+        "crossing_seconds": 10.466
+      }
+    ]
+  },
+  "IMG_2535": {
+    "fps": 30.002423459083932,
+    "calibration": [
+      100,
+      150
+    ],
+    "attempts": [
+      {
+        "start": 193,
+        "down": 244,
+        "cross": 259,
+        "decision": 264,
+        "result": "reset",
+        "crossing_seconds": 8.633
+      },
+      {
+        "start": 301,
+        "down": 339,
+        "cross": 356,
+        "decision": 359,
+        "result": "reset",
+        "crossing_seconds": 11.866
+      },
+      {
+        "start": 416,
+        "down": 498,
+        "cross": 511,
+        "decision": 514,
+        "result": "impact",
+        "crossing_seconds": 17.032
+      }
+    ]
+  },
+  "IMG_2536": {
+    "fps": 30.00407664084794,
+    "calibration": [
+      82,
+      132
+    ],
+    "attempts": [
+      {
+        "start": 183,
+        "down": 236,
+        "cross": 244,
+        "decision": 246,
+        "result": "impact",
+        "crossing_seconds": 8.132
+      }
+    ]
+  },
+  "IMG_2537": {
+    "fps": 30.002347601533767,
+    "calibration": [
+      95,
+      145
+    ],
+    "attempts": [
+      {
+        "start": 153,
+        "down": 176,
+        "cross": null,
+        "decision": 200,
+        "result": "reset",
+        "crossing_seconds": null
+      },
+      {
+        "start": 269,
+        "down": 312,
+        "cross": 323,
+        "decision": 325,
+        "result": "impact",
+        "crossing_seconds": 10.766
+      }
+    ]
+  },
+  "IMG_2538": {
+    "fps": 30.00261346807213,
+    "calibration": [
+      512,
+      562
+    ],
+    "attempts": []
+  }
+}

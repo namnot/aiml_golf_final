@@ -1,0 +1,127 @@
+{
+  "video": "IMG_2530.MOV",
+  "frames": 561,
+  "fps": 30.002674035118993,
+  "status": "reviewed_by_user",
+  "provenance": "Assistant visually inspected the original video contact frames. Not classifier output.",
+  "boundary_review_bands": [
+    {
+      "frame": 157,
+      "radius_frames": 10,
+      "reason": "Transition from general positioning to golf address."
+    },
+    {
+      "frame": 267,
+      "radius_frames": 4,
+      "reason": "First meaningful backswing motion."
+    },
+    {
+      "frame": 326,
+      "radius_frames": 5,
+      "reason": "Change from held top to downward motion; wrist visibility low."
+    },
+    {
+      "frame": 339,
+      "radius_frames": 2,
+      "reason": "Virtual impact: descending hands pass lower-front address region. Visual proposal, not measured contact."
+    },
+    {
+      "frame": 363,
+      "radius_frames": 8,
+      "reason": "Follow-through settles into finish."
+    },
+    {
+      "frame": 399,
+      "radius_frames": 7,
+      "reason": "Release of finish and return to non-practice."
+    }
+  ],
+  "segments": [
+    {
+      "video": "IMG_2530.MOV",
+      "start_frame": 0,
+      "end_frame_exclusive": 157,
+      "start_seconds": 0.0,
+      "end_seconds": 5.2333,
+      "label": "non_practice",
+      "status": "reviewed_by_user",
+      "author": "assistant_visual_proposal",
+      "note": "화면 진입·걷기·자리 잡기. 골프 준비 자세로 넘어가는 경계 확인 필요.",
+      "training_eligible": true
+    },
+    {
+      "video": "IMG_2530.MOV",
+      "start_frame": 157,
+      "end_frame_exclusive": 267,
+      "start_seconds": 5.2333,
+      "end_seconds": 8.9,
+      "label": "address",
+      "status": "reviewed_by_user",
+      "author": "assistant_visual_proposal",
+      "note": "손을 모으고 발과 상체를 골프 준비 자세로 맞추는 구간.",
+      "training_eligible": true
+    },
+    {
+      "video": "IMG_2530.MOV",
+      "start_frame": 267,
+      "end_frame_exclusive": 326,
+      "start_seconds": 8.9,
+      "end_seconds": 10.8667,
+      "label": "backswing",
+      "status": "reviewed_by_user",
+      "author": "assistant_visual_proposal",
+      "note": "팔을 올리는 백스윙. 정점에서 잠시 멈추는 부분도 포함.",
+      "training_eligible": true
+    },
+    {
+      "video": "IMG_2530.MOV",
+      "start_frame": 326,
+      "end_frame_exclusive": 339,
+      "start_seconds": 10.8667,
+      "end_seconds": 11.3,
+      "label": "downswing",
+      "status": "reviewed_by_user",
+      "author": "assistant_visual_proposal",
+      "note": "정점에서 손이 내려와 몸 앞 아래쪽에 도달하기 전. 가상 임팩트 경계 검토 필요.",
+      "training_eligible": true
+    },
+    {
+      "video": "IMG_2530.MOV",
+      "start_frame": 339,
+      "end_frame_exclusive": 363,
+      "start_seconds": 11.3,
+      "end_seconds": 12.1,
+      "label": "followthrough",
+      "status": "reviewed_by_user",
+      "author": "assistant_visual_proposal",
+      "note": "손이 몸 앞 아래쪽 6시 방향을 통과하는 가상 임팩트부터 피니시 도달 전까지. 339±2프레임 확인 필요.",
+      "training_eligible": true
+    },
+    {
+      "video": "IMG_2530.MOV",
+      "start_frame": 363,
+      "end_frame_exclusive": 399,
+      "start_seconds": 12.1,
+      "end_seconds": 13.3,
+      "label": "finish",
+      "status": "reviewed_by_user",
+      "author": "assistant_visual_proposal",
+      "note": "주 스윙이 끝난 뒤 피니시 자세를 유지하는 구간.",
+      "training_eligible": true
+    },
+    {
+      "video": "IMG_2530.MOV",
+      "start_frame": 399,
+      "end_frame_exclusive": 561,
+      "start_seconds": 13.3,
+      "end_seconds": 18.6983,
+      "label": "non_practice",
+      "status": "reviewed_by_user",
+      "author": "assistant_visual_proposal",
+      "note": "피니시 해제·옷 정리·번호 표시·카메라 접근. 번호 표시는 비연습.",
+      "training_eligible": true
+    }
+  ],
+  "review_basis": "User accepted this six-class representative draft in chat; no changes to its boundary frames.",
+  "review_recorded_utc": "20261213T004946Z"
+}

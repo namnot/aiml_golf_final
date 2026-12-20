@@ -1,0 +1,161 @@
+{
+  "video": "IMG_2532.MOV",
+  "frames": 710,
+  "fps": 30.004225947316524,
+  "status": "draft_needs_review",
+  "created_utc": "20261213T004946Z",
+  "provenance": "Assistant visual annotation proposal from sampled overview and dense boundary frames. Not classifier predictions; no user approval.",
+  "class_schema": "six_classes_v2",
+  "boundary_review_bands": [
+    {
+      "frame": 54,
+      "radius_frames": 8,
+      "reason": "Visual proposal; verify transition in adjacent frames."
+    },
+    {
+      "frame": 170,
+      "radius_frames": 8,
+      "reason": "Visual proposal; verify transition in adjacent frames."
+    },
+    {
+      "frame": 225,
+      "radius_frames": 8,
+      "reason": "Visual proposal; verify transition in adjacent frames."
+    },
+    {
+      "frame": 310,
+      "radius_frames": 8,
+      "reason": "Visual proposal; verify transition in adjacent frames."
+    },
+    {
+      "frame": 378,
+      "radius_frames": 8,
+      "reason": "Visual proposal; verify transition in adjacent frames."
+    },
+    {
+      "frame": 390,
+      "radius_frames": 3,
+      "reason": "Visual proposal; verify transition in adjacent frames."
+    },
+    {
+      "frame": 417,
+      "radius_frames": 8,
+      "reason": "Visual proposal; verify transition in adjacent frames."
+    },
+    {
+      "frame": 469,
+      "radius_frames": 8,
+      "reason": "Visual proposal; verify transition in adjacent frames."
+    }
+  ],
+  "segments": [
+    {
+      "video": "IMG_2532.MOV",
+      "start_frame": 0,
+      "end_frame_exclusive": 54,
+      "start_seconds": 0.0,
+      "end_seconds": 1.7997,
+      "label": "non_practice",
+      "status": "draft_needs_review",
+      "author": "assistant_visual_proposal",
+      "note": "걷기·번호 표시·옷/머리 정리·일반 몸풀기. 준비 자세와의 경계 확인 필요.",
+      "training_eligible": false
+    },
+    {
+      "video": "IMG_2532.MOV",
+      "start_frame": 54,
+      "end_frame_exclusive": 170,
+      "start_seconds": 1.7997,
+      "end_seconds": 5.6659,
+      "label": "address",
+      "status": "draft_needs_review",
+      "author": "assistant_visual_proposal",
+      "note": "골프 준비 자세와 작은 왜글. 손을 뒤로 올리기 시작하는 경계 확인.",
+      "training_eligible": false
+    },
+    {
+      "video": "IMG_2532.MOV",
+      "start_frame": 170,
+      "end_frame_exclusive": 225,
+      "start_seconds": 5.6659,
+      "end_seconds": 7.4989,
+      "label": "needs_review",
+      "status": "draft_needs_review",
+      "author": "assistant_visual_proposal",
+      "note": "팔을 올렸다가 준비 자세로 복귀하는 예비 동작. 분류 규칙 미확정이므로 정답·학습에서 제외.",
+      "training_eligible": false
+    },
+    {
+      "video": "IMG_2532.MOV",
+      "start_frame": 225,
+      "end_frame_exclusive": 310,
+      "start_seconds": 7.4989,
+      "end_seconds": 10.3319,
+      "label": "address",
+      "status": "draft_needs_review",
+      "author": "assistant_visual_proposal",
+      "note": "골프 준비 자세와 작은 왜글. 손을 뒤로 올리기 시작하는 경계 확인.",
+      "training_eligible": false
+    },
+    {
+      "video": "IMG_2532.MOV",
+      "start_frame": 310,
+      "end_frame_exclusive": 378,
+      "start_seconds": 10.3319,
+      "end_seconds": 12.5982,
+      "label": "backswing",
+      "status": "draft_needs_review",
+      "author": "assistant_visual_proposal",
+      "note": "팔을 뒤로 들어 올리는 구간. 정점에서 잠시 멈춘 부분 포함.",
+      "training_eligible": false
+    },
+    {
+      "video": "IMG_2532.MOV",
+      "start_frame": 378,
+      "end_frame_exclusive": 390,
+      "start_seconds": 12.5982,
+      "end_seconds": 12.9982,
+      "label": "downswing",
+      "status": "draft_needs_review",
+      "author": "assistant_visual_proposal",
+      "note": "백스윙 정점에서 내려오기 시작. 가상 임팩트 전까지.",
+      "training_eligible": false
+    },
+    {
+      "video": "IMG_2532.MOV",
+      "start_frame": 390,
+      "end_frame_exclusive": 417,
+      "start_seconds": 12.9982,
+      "end_seconds": 13.898,
+      "label": "followthrough",
+      "status": "draft_needs_review",
+      "author": "assistant_visual_proposal",
+      "note": "내려오는 손이 몸 앞 아래쪽(6시 방향)을 통과한 가상 임팩트부터. 실제 타격 측정 아님.",
+      "training_eligible": false
+    },
+    {
+      "video": "IMG_2532.MOV",
+      "start_frame": 417,
+      "end_frame_exclusive": 469,
+      "start_seconds": 13.898,
+      "end_seconds": 15.6311,
+      "label": "finish",
+      "status": "draft_needs_review",
+      "author": "assistant_visual_proposal",
+      "note": "큰 팔 동작과 회전이 끝난 피니시 유지. 자세를 풀기 시작하면 비연습.",
+      "training_eligible": false
+    },
+    {
+      "video": "IMG_2532.MOV",
+      "start_frame": 469,
+      "end_frame_exclusive": 710,
+      "start_seconds": 15.6311,
+      "end_seconds": 23.6633,
+      "label": "non_practice",
+      "status": "draft_needs_review",
+      "author": "assistant_visual_proposal",
+      "note": "걷기·번호 표시·옷/머리 정리·일반 몸풀기. 준비 자세와의 경계 확인 필요.",
+      "training_eligible": false
+    }
+  ]
+}

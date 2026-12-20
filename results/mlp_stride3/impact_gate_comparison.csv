@@ -1,0 +1,10 @@
+﻿video,reference,start,end_exclusive,before,after,first_mlp_frame,confirmed_frame,delay_seconds
+IMG_2532,needs_review,170,225,0,0,,,
+IMG_2532,downswing,378,390,1,1,386,392,0.2
+IMG_2533,needs_review,135,183,1,0,176,,
+IMG_2533,downswing,280,292,1,1,289,295,0.2
+IMG_2535,needs_review,190,270,1,0,245,,
+IMG_2535,needs_review,303,360,1,0,347,,
+IMG_2535,downswing,496,511,1,1,502,514,0.4
+IMG_2537,needs_review,151,204,1,0,191,,
+IMG_2537,downswing,309,322,1,1,316,325,0.3

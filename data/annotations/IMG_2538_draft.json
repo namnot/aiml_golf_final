@@ -1,0 +1,42 @@
+{
+  "video": "IMG_2538.MOV",
+  "frames": 574,
+  "fps": 30.00261346807213,
+  "status": "draft_needs_review",
+  "created_utc": "20261213T004946Z",
+  "provenance": "Assistant visual annotation proposal from sampled overview and dense boundary frames. Not classifier predictions; no user approval.",
+  "class_schema": "six_classes_v2",
+  "boundary_review_bands": [
+    {
+      "frame": 500,
+      "radius_frames": 8,
+      "reason": "Visual proposal; verify transition in adjacent frames."
+    }
+  ],
+  "segments": [
+    {
+      "video": "IMG_2538.MOV",
+      "start_frame": 0,
+      "end_frame_exclusive": 500,
+      "start_seconds": 0.0,
+      "end_seconds": 16.6652,
+      "label": "non_practice",
+      "status": "draft_needs_review",
+      "author": "assistant_visual_proposal",
+      "note": "걷기·번호 표시·옷/머리 정리·일반 몸풀기. 준비 자세와의 경계 확인 필요.",
+      "training_eligible": false
+    },
+    {
+      "video": "IMG_2538.MOV",
+      "start_frame": 500,
+      "end_frame_exclusive": 574,
+      "start_seconds": 16.6652,
+      "end_seconds": 19.1317,
+      "label": "address",
+      "status": "draft_needs_review",
+      "author": "assistant_visual_proposal",
+      "note": "골프 준비 자세와 작은 왜글. 손을 뒤로 올리기 시작하는 경계 확인.",
+      "training_eligible": false
+    }
+  ]
+}

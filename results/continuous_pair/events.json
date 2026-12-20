@@ -1,0 +1,77 @@
+{
+  "clips": [
+    "IMG_2532",
+    "IMG_2535"
+  ],
+  "join_frame": 710,
+  "once": [
+    [
+      23,
+      "armed"
+    ],
+    [
+      392,
+      "counted"
+    ]
+  ],
+  "initial_rearm": [
+    [
+      23,
+      "armed"
+    ],
+    [
+      392,
+      "counted"
+    ],
+    [
+      738,
+      "armed"
+    ],
+    [
+      975,
+      "counted"
+    ],
+    [
+      990,
+      "armed"
+    ],
+    [
+      1072,
+      "returned"
+    ],
+    [
+      1225,
+      "counted"
+    ]
+  ],
+  "continuous": [
+    [
+      23,
+      "armed"
+    ],
+    [
+      211,
+      "returned"
+    ],
+    [
+      392,
+      "counted"
+    ],
+    [
+      738,
+      "armed"
+    ],
+    [
+      974,
+      "returned"
+    ],
+    [
+      1070,
+      "returned"
+    ],
+    [
+      1224,
+      "counted"
+    ]
+  ]
+}
