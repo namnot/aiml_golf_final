@@ -1,0 +1,70 @@
+{
+  "source": "IMG_2526.MOV",
+  "fps": 30.001847973389182,
+  "frames": 2700,
+  "reference_count": 5,
+  "count": 5,
+  "matched": 5,
+  "missed": 0,
+  "extra": 0,
+  "counted_frames": [
+    227,
+    585,
+    1021,
+    1767,
+    2557
+  ],
+  "reference_windows_seconds": [
+    [
+      5,
+      10
+    ],
+    [
+      16,
+      22
+    ],
+    [
+      30,
+      37
+    ],
+    [
+      56,
+      62
+    ],
+    [
+      83,
+      90
+    ]
+  ],
+  "events": {
+    "91": "ready",
+    "227": "swing confirmed",
+    "377": "ready",
+    "585": "swing confirmed",
+    "742": "ready",
+    "1021": "swing confirmed",
+    "1578": "ready",
+    "1767": "swing confirmed",
+    "1942": "ready",
+    "2327": "returned to address",
+    "2557": "swing confirmed"
+  },
+  "labelled_samples": 394,
+  "scored_samples": 394,
+  "correct_samples": 341,
+  "example_error": {
+    "frame": 220,
+    "seconds": 7.332881634329125,
+    "reference": "downswing",
+    "prediction": "followthrough",
+    "p_downswing": 0.3667698800563812
+  },
+  "classes_predicted": [
+    "non_practice",
+    "address",
+    "backswing",
+    "downswing",
+    "followthrough",
+    "finish"
+  ]
+}
